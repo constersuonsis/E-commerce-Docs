@@ -1,0 +1,17 @@
+{
+  "name": "autoparts-api-docs",
+  "version": "1.0.0",
+  "private": true,
+  "description": "VitePress documentation for AutoParts E-commerce Core API",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
